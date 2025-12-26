@@ -1,0 +1,17 @@
+{
+    "name": "dell/excel_datatable_core_php",
+    "autoload": {
+        "psr-4": {
+            "Dell\\ExcelDatatableCorePhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ThakarShivam175",
+            "email": "shivam.criatix.infotech@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.3"
+    }
+}
